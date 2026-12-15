@@ -32,6 +32,8 @@ Rails.application.routes.draw do
   get 'fieldwork25', to: redirect('https://docs.google.com/document/d/19eLJIlsOuKmC0sMlSqC-C8gGmI9XIOtS_8jQ5pHBuWc'), as: :fieldwork25
   get 'pairwork25', to: redirect('https://docs.google.com/document/d/1ZSf8g-G3rbklbpEDq_WFCykOUy921ZQwb9YZvFPbhbw'), as: :pairwork25
   get 'exclusion', to: redirect('https://docs.google.com/document/d/1sJESDvuz-M9hUeuUs-8SJrrp21afWRaYHQpYBFaJTEc'), as: :exclusion
+  # Slides for Ed's AI trends talk to the Defra design team (16 Dec 2026). 302 so the deck can move without browsers caching the old address.
+  get 'defra', to: redirect('https://claude.ai/artifact/Evkij3MeiH58MVM9HN4rQb', status: 302), as: :defra
 
   post 'webhooks', to: 'webhooks#index'
 
